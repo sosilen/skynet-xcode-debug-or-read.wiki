@@ -1,1 +1,0 @@
-![xcode 设置图片](https://github.com/sosilen/skynet-xcode-debug-or-read/blob/master/config%20xcode%20%E8%AE%BE%E7%BD%AE.jpg)
